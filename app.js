@@ -21,6 +21,8 @@ const server = http.createServer((req, res) => {
     <h1>Hello Node.js</h1>
     <p>这是一个最小化的 Node.js Web 应用</p>
     <p>服务器时间：${new Date().toISOString()}</p>
+    <p>北京时间：${new Date().toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai' })}</p>
+    <p>温哥华时间：${new Date().toLocaleString('zh-CN', { timeZone: 'America/Vancouver' })}</p>
   </div>
 </body>
 </html>
